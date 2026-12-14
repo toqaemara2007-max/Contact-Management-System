@@ -1,25 +1,34 @@
 # Contact Management System
-A C++ console application for managing contacts using a singly linked list and hash tables.
+
+A C++ desktop GUI application for managing contacts using a Singly Linked List and Hash Tables.
 
 ## Features
-- Add contacts
-- Search by ID or phone number
-- Update a contact by ID
-- Delete a contact by ID
-- Display all contacts
-- Reject duplicate IDs and phone numbers
+- Add new contacts.
+- Search contacts by ID.
+- Search contacts by phone number.
+- Update existing contacts.
+- Delete contacts.
+- Display all contacts in a list.
+- Prevent duplicate contact IDs and phone numbers.
+- Clear input fields.
 
-## Data structures
-- Singly Linked List: stores contacts and supports traversal, insertion, and deletion.
-- Hash Table with separate chaining: provides lookup by ID and phone number.
+## User Interface
+The application provides a Windows graphical user interface built using the Win32 API.
 
-## Build
-Compile `main.cpp` with a C++11-or-newer compiler, for example:
-`g++ -std=c++11 -Wall -Wextra -pedantic main.cpp -o ContactManagementSystem`
+## Data Structures
+- **Singly Linked List:** Stores and manages contact records.
+- **Hash Tables:** Provide fast searching by contact ID and phone number.
+- **Separate Chaining:** Handles hash collisions.
 
-Run:
-- Windows: `ContactManagementSystem.exe`
-- Linux/macOS: `./ContactManagementSystem`
+## Technologies
+- C++
+- Windows API (Win32)
+- Code::Blocks IDE
 
-## Notes
-This version keeps contacts in memory while the program is running. Data is not saved after the application closes.
+## How to Run
+1. Open `ContactManagementGUI.cbp` using Code::Blocks.
+2. Build the project.
+3. Run the application.
+
+## Note
+Contacts are stored in memory while the application is running. They are not permanently saved after closing the application.
